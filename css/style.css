@@ -1,0 +1,47 @@
+body {
+  max-width: 1200px;
+  margin: auto;
+  background-image: url(../images/bg.jpg);
+}
+
+h1 {
+  text-align: center;
+  color: green;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.galerie{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: left;
+}
+
+.galerie img{
+  max-width: 150px; 
+  height: 150px;
+  width: 100%;
+  border: 2px solid white;
+  transition: transform 0.2s, filter 0.3s;
+  cursor: pointer
+}
+
+@media (max-width: 430px){
+    .galerie img {
+    max-width: 100px;
+    height: 100px;
+    }
+  
+}
+
+.galerie img:hover{
+  transform: scale(1.2);
+  z-index: 5;
+  filter: none;
+}
+
+.galerie img:not(:hover){
+  filter: grayscale(1);
+  filter: sepia(1);
+  transform: scale(0.8);
+}
